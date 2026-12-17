@@ -1,0 +1,505 @@
+{
+  "users": [
+    {
+      "id": "user-interviewer-sarah",
+      "name": "Sarah Chen",
+      "email": "sarah.chen@nodeconnect.dev",
+      "password": "$2b$10$HyZ8Yv5Pp/qNQcE2bkxICuRuW/BH25HxtHQ0fDwG2.pYuEgVC7Zze",
+      "role": "interviewer",
+      "avatarUrl": "/src/assets/images/avatar_interviewer_1_1797481023879.jpg",
+      "bio": "Director of Engineering focused on distributed systems, frontend platform architecture, and structured technical hiring.",
+      "skills": [
+        "System Design",
+        "React",
+        "TypeScript",
+        "Distributed Systems",
+        "Engineering Leadership"
+      ],
+      "company": "Stripe",
+      "designation": "Director of Engineering",
+      "experienceYears": 11,
+      "expertise": [
+        "Frontend Architecture",
+        "System Design",
+        "Technical Leadership"
+      ],
+      "education": [
+        {
+          "institution": "UC Berkeley",
+          "degree": "B.S. Computer Science",
+          "year": "2015"
+        }
+      ],
+      "workExperience": [
+        {
+          "company": "Stripe",
+          "role": "Director of Engineering",
+          "duration": "2021 - Present",
+          "summary": "Leading developer productivity and checkout platform teams."
+        }
+      ],
+      "resumeUrl": "",
+      "resumeName": "",
+      "isOnline": false,
+      "lastSeen": "2026-12-17T04:27:49.509Z",
+      "createdAt": "2026-12-07T04:25:02.559Z",
+      "updatedAt": "2026-12-17T04:27:49.509Z"
+    },
+    {
+      "id": "user-interviewer-vikram",
+      "name": "Vikram Rao",
+      "email": "vikram.rao@nodeconnect.dev",
+      "password": "$2b$10$HyZ8Yv5Pp/qNQcE2bkxICuRuW/BH25HxtHQ0fDwG2.pYuEgVC7Zze",
+      "role": "interviewer",
+      "avatarUrl": "/src/assets/images/avatar_interviewer_2_1797481023917.jpg",
+      "bio": "Principal Systems Architect mentoring backend and cloud engineers through realistic system design mock and hiring panels.",
+      "skills": [
+        "Node.js",
+        "MongoDB",
+        "Kubernetes",
+        "Go",
+        "Microservices"
+      ],
+      "company": "Google",
+      "designation": "Principal Systems Architect",
+      "experienceYears": 13,
+      "expertise": [
+        "Cloud Infrastructure",
+        "High-Throughput APIs",
+        "Database Internals"
+      ],
+      "education": [
+        {
+          "institution": "IIT Madras",
+          "degree": "M.Tech Computer Science",
+          "year": "2013"
+        }
+      ],
+      "workExperience": [
+        {
+          "company": "Google",
+          "role": "Principal Systems Architect",
+          "duration": "2019 - Present",
+          "summary": "Designing global observability and low-latency RPC services."
+        }
+      ],
+      "resumeUrl": "",
+      "resumeName": "",
+      "isOnline": false,
+      "lastSeen": "2026-12-17T03:50:02.559Z",
+      "createdAt": "2026-12-08T20:25:02.559Z",
+      "updatedAt": "2026-12-17T02:25:02.559Z"
+    },
+    {
+      "id": "user-interviewee-arjun",
+      "name": "Arjun Patel",
+      "email": "arjun.patel@nodeconnect.dev",
+      "password": "$2b$10$HyZ8Yv5Pp/qNQcE2bkxICuRuW/BH25HxtHQ0fDwG2.pYuEgVC7Zze",
+      "role": "interviewee",
+      "avatarUrl": "/src/assets/images/avatar_interviewee_1_1797481024669.jpg",
+      "bio": "Full-stack software engineer with 3+ years building TypeScript, React, Node.js, and MongoDB web applications.",
+      "skills": [
+        "React",
+        "Node.js",
+        "TypeScript",
+        "MongoDB",
+        "Express",
+        "WebRTC",
+        "Tailwind CSS"
+      ],
+      "company": "FinStack Labs",
+      "designation": "Software Engineer II",
+      "experienceYears": 3,
+      "expertise": [
+        "Full-Stack Web",
+        "REST & WebSockets"
+      ],
+      "education": [
+        {
+          "institution": "NIT Trichy",
+          "degree": "B.Tech Computer Science",
+          "year": "2023"
+        }
+      ],
+      "workExperience": [
+        {
+          "company": "FinStack Labs",
+          "role": "Software Engineer II",
+          "duration": "2023 - Present",
+          "summary": "Built real-time reconciliation dashboards and payment webhooks."
+        }
+      ],
+      "resumeUrl": "",
+      "resumeName": "Arjun_Patel_FullStack_Resume.pdf",
+      "isOnline": false,
+      "lastSeen": "2026-12-17T04:25:42.826Z",
+      "createdAt": "2026-12-10T05:45:02.559Z",
+      "updatedAt": "2026-12-17T04:25:42.826Z"
+    }
+  ],
+  "interviews": [
+    {
+      "id": "int-101",
+      "title": "Senior Full-Stack Engineer — Technical Round",
+      "description": "Live full-stack architecture and React state concurrency walkthrough followed by API design Q&A.",
+      "requiredSkills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "MongoDB"
+      ],
+      "date": "2026-12-17",
+      "time": "15:00",
+      "duration": 45,
+      "roomId": "NC-4821-STRP",
+      "interviewerId": "user-interviewer-sarah",
+      "intervieweeId": "user-interviewee-arjun",
+      "inviteEmail": "arjun.patel@nodeconnect.dev",
+      "company": "Stripe",
+      "status": "in_progress",
+      "notes": "Focus on real-time state sync and fault tolerance.",
+      "createdAt": "2026-12-16T04:25:02.559Z",
+      "updatedAt": "2026-12-17T04:25:08.482Z"
+    },
+    {
+      "id": "int-102",
+      "title": "Distributed Backend Systems — Invitation",
+      "description": "Deep dive into rate limiting, database sharding, and WebSocket fanout architectures.",
+      "requiredSkills": [
+        "Node.js",
+        "System Design",
+        "Redis",
+        "MongoDB"
+      ],
+      "date": "2026-12-18",
+      "time": "11:30",
+      "duration": 60,
+      "roomId": "NC-9104-GOOG",
+      "interviewerId": "user-interviewer-vikram",
+      "intervieweeId": "user-interviewee-arjun",
+      "inviteEmail": "arjun.patel@nodeconnect.dev",
+      "company": "Google",
+      "status": "pending",
+      "notes": "",
+      "createdAt": "2026-12-16T18:25:02.559Z",
+      "updatedAt": "2026-12-16T18:25:02.559Z"
+    },
+    {
+      "id": "int-103",
+      "title": "Frontend Performance & Accessibility Assessment",
+      "description": "Open mock & hiring evaluation covering Core Web Vitals, rendering pipelines, and ARIA patterns.",
+      "requiredSkills": [
+        "React",
+        "Web Performance",
+        "TypeScript",
+        "CSS"
+      ],
+      "date": "2026-12-18",
+      "time": "16:00",
+      "duration": 45,
+      "roomId": "NC-7732-OPEN",
+      "interviewerId": "user-interviewer-sarah",
+      "intervieweeId": null,
+      "inviteEmail": "",
+      "company": "Stripe",
+      "status": "open",
+      "notes": "",
+      "createdAt": "2026-12-16T21:45:02.559Z",
+      "updatedAt": "2026-12-16T21:45:02.559Z"
+    },
+    {
+      "id": "int-104",
+      "title": "MERN Stack Core Fundamentals — Screening",
+      "description": "Completed initial screening covering Express middleware, JWT security, and React hooks.",
+      "requiredSkills": [
+        "MongoDB",
+        "Express",
+        "React",
+        "Node.js"
+      ],
+      "date": "2026-12-14",
+      "time": "10:00",
+      "duration": 30,
+      "roomId": "NC-3310-PAST",
+      "interviewerId": "user-interviewer-sarah",
+      "intervieweeId": "user-interviewee-arjun",
+      "inviteEmail": "arjun.patel@nodeconnect.dev",
+      "company": "Stripe",
+      "status": "completed",
+      "notes": "Strong fundamentals on event loop and schema indexing.",
+      "createdAt": "2026-12-14T04:25:02.559Z",
+      "updatedAt": "2026-12-14T06:25:02.559Z"
+    },
+    {
+      "title": "Playwright Architecture Round",
+      "description": "Evaluating end-to-end WebRTC and Express architecture.",
+      "requiredSkills": [
+        "React",
+        "TypeScript",
+        "Node.js"
+      ],
+      "date": "2026-12-17",
+      "time": "14:00",
+      "duration": 45,
+      "roomId": "NC-716B-F7B6",
+      "interviewerId": "user-interviewer-sarah",
+      "intervieweeId": null,
+      "inviteEmail": "",
+      "company": "Stripe",
+      "status": "open",
+      "notes": "",
+      "id": "int-cdcc305f",
+      "createdAt": "2026-12-17T04:25:03.544Z",
+      "updatedAt": "2026-12-17T04:25:03.544Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-1",
+      "roomId": "NC-4821-STRP",
+      "interviewId": "int-101",
+      "senderId": "user-interviewer-sarah",
+      "senderName": "Sarah Chen",
+      "senderRole": "interviewer",
+      "content": "Welcome to the interview room! Feel free to test your microphone and share any diagrams here.",
+      "imageUrl": "",
+      "messageType": "text",
+      "deliveryStatus": "read",
+      "createdAt": "2026-12-17T03:40:02.559Z",
+      "updatedAt": "2026-12-17T03:40:02.559Z"
+    },
+    {
+      "id": "msg-2",
+      "roomId": "NC-4821-STRP",
+      "interviewId": "int-101",
+      "senderId": "user-interviewee-arjun",
+      "senderName": "Arjun Patel",
+      "senderRole": "interviewee",
+      "content": "Thanks Sarah! Audio and camera are ready on my side.",
+      "imageUrl": "",
+      "messageType": "text",
+      "deliveryStatus": "read",
+      "createdAt": "2026-12-17T03:43:02.559Z",
+      "updatedAt": "2026-12-17T03:43:02.559Z"
+    },
+    {
+      "roomId": "NC-4821-STRP",
+      "interviewId": "int-101",
+      "senderId": "user-interviewer-sarah",
+      "senderName": "Sarah Chen",
+      "senderRole": "interviewer",
+      "content": "Hello from automated verification!",
+      "imageUrl": "",
+      "messageType": "text",
+      "deliveryStatus": "delivered",
+      "id": "msg-7ad9dd33-f4a6-454c-9639-0eb32654a8e3",
+      "createdAt": "2026-12-17T04:25:08.693Z",
+      "updatedAt": "2026-12-17T04:25:08.693Z"
+    },
+    {
+      "roomId": "NC-4821-STRP",
+      "interviewId": "int-101",
+      "senderId": "user-interviewer-sarah",
+      "senderName": "Sarah Chen",
+      "senderRole": "interviewer",
+      "content": "Here is our system diagram.",
+      "imageUrl": "/uploads/chat-1797481609720-487ac70d-ad6f-42b8-a8b0-930e4d6326a7.jpg",
+      "messageType": "mixed",
+      "deliveryStatus": "delivered",
+      "id": "msg-c5d12e08-9a3b-4038-a7de-cec108ff4bf3",
+      "createdAt": "2026-12-17T04:26:49.728Z",
+      "updatedAt": "2026-12-17T04:26:49.728Z"
+    }
+  ],
+  "posts": [
+    {
+      "authorId": "user-interviewee-arjun",
+      "title": "Microsoft System Design Experience",
+      "content": "Focused on distributed caching, idempotent webhooks, and collaborative debugging.",
+      "category": "Interview Experience",
+      "company": "Microsoft",
+      "jobRole": "",
+      "experienceLevel": "Mid-Level",
+      "imageUrl": "",
+      "likes": [],
+      "commentCount": 1,
+      "id": "post-7c49a747",
+      "createdAt": "2026-12-17T04:25:32.733Z",
+      "updatedAt": "2026-12-17T04:25:32.733Z"
+    },
+    {
+      "id": "post-1",
+      "authorId": "user-interviewee-arjun",
+      "title": "Google L4 Backend Interview Experience — 4 Rounds Breakdown",
+      "content": "Just wrapped up my L4 loop at Google. Round 1 focused on graph traversal with state compression. Round 2 was concurrency in Go/Node.js around bounded worker pools. Round 3 was a system design deep dive on a distributed notification pipeline (idempotency keys + dead letter queues). Key takeaway: narrate trade-offs before writing code and clarify QPS constraints upfront.",
+      "category": "Interview Experience",
+      "company": "Google",
+      "jobRole": "Software Engineer (L4)",
+      "experienceLevel": "Mid-Level",
+      "imageUrl": "/src/assets/images/feature_community_collab_1797481024366.jpg",
+      "likes": [
+        "user-interviewer-sarah",
+        "user-interviewer-vikram"
+      ],
+      "commentCount": 2,
+      "createdAt": "2026-12-15T04:25:02.559Z",
+      "updatedAt": "2026-12-15T04:25:02.559Z"
+    },
+    {
+      "id": "post-2",
+      "authorId": "user-interviewer-sarah",
+      "title": "What I Actually Look For in Senior Frontend System Design Rounds",
+      "content": "When interviewing at Stripe, I care far less about memorized buzzwords and much more about state boundaries, failure recovery, optimistic UI rollback, and keyboard accessibility. Always explain how you would measure latency in production and handle partial API degradation.",
+      "category": "Interview Tips",
+      "company": "Stripe",
+      "jobRole": "Senior Frontend Engineer",
+      "experienceLevel": "Senior",
+      "imageUrl": "",
+      "likes": [
+        "user-interviewee-arjun",
+        "user-interviewer-vikram"
+      ],
+      "commentCount": 1,
+      "createdAt": "2026-12-15T19:05:02.559Z",
+      "updatedAt": "2026-12-15T19:05:02.559Z"
+    },
+    {
+      "id": "post-3",
+      "authorId": "user-interviewee-arjun",
+      "title": "Amazon SDE-2 Coding & Leadership Principles Experience",
+      "content": "Every technical round started with 15 minutes of Leadership Principles (Ownership and Dive Deep). For coding, I got an LRU cache variation with TTL expiration and a tree serialization problem. Prepare 6 concrete STAR stories with measurable metrics.",
+      "category": "Interview Experience",
+      "company": "Amazon",
+      "jobRole": "SDE II",
+      "experienceLevel": "Mid-Level",
+      "imageUrl": "",
+      "likes": [
+        "user-interviewer-vikram"
+      ],
+      "commentCount": 0,
+      "createdAt": "2026-12-16T03:25:02.559Z",
+      "updatedAt": "2026-12-16T03:25:02.559Z"
+    },
+    {
+      "id": "post-4",
+      "authorId": "user-interviewer-vikram",
+      "title": "TCS Digital & Prime Technical Interview Questions 2026",
+      "content": "Candidates interviewing for TCS Prime should expect strong coverage of SQL joins/indexing, REST API idempotency, OOP design patterns, and 2 medium array/string coding questions. Be ready to explain every project listed on your resume end-to-end.",
+      "category": "Technical Interview Questions",
+      "company": "TCS",
+      "jobRole": "Systems Engineer Prime",
+      "experienceLevel": "Entry-Level",
+      "imageUrl": "",
+      "likes": [
+        "user-interviewee-arjun"
+      ],
+      "commentCount": 0,
+      "createdAt": "2026-12-16T10:05:02.559Z",
+      "updatedAt": "2026-12-16T10:05:02.559Z"
+    },
+    {
+      "id": "post-5",
+      "authorId": "user-interviewee-arjun",
+      "title": "Microsoft & Infosys Culture + Interview Process Comparison",
+      "content": "Infosys Specialist Programmer emphasized dynamic programming and clean OOP code during the 3-hour assessment, followed by a practical project defense. Microsoft focused heavily on collaborative debugging and API contract design.",
+      "category": "Company Reviews",
+      "company": "Microsoft",
+      "jobRole": "Software Engineer",
+      "experienceLevel": "Mid-Level",
+      "imageUrl": "",
+      "likes": [],
+      "commentCount": 0,
+      "createdAt": "2026-12-16T16:25:02.559Z",
+      "updatedAt": "2026-12-16T16:25:02.559Z"
+    },
+    {
+      "id": "post-6",
+      "authorId": "user-interviewer-sarah",
+      "title": "Infosys Specialist Programmer — Coding Patterns to Master",
+      "content": "Focus on sliding window, monotonic stack, binary search on answer space, and BFS shortest path. Writing clean helper functions with clear edge-case handling sets candidates apart immediately.",
+      "category": "Coding Questions",
+      "company": "Infosys",
+      "jobRole": "Specialist Programmer",
+      "experienceLevel": "Entry-Level",
+      "imageUrl": "",
+      "likes": [
+        "user-interviewee-arjun"
+      ],
+      "commentCount": 0,
+      "createdAt": "2026-12-16T23:25:02.559Z",
+      "updatedAt": "2026-12-16T23:25:02.559Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "cmt-1",
+      "postId": "post-1",
+      "authorId": "user-interviewer-vikram",
+      "parentCommentId": null,
+      "content": "Great breakdown! Did they ask you to estimate storage bandwidth for the dead-letter queue?",
+      "likes": [
+        "user-interviewee-arjun"
+      ],
+      "createdAt": "2026-12-15T10:45:02.559Z",
+      "updatedAt": "2026-12-15T10:45:02.559Z"
+    },
+    {
+      "id": "cmt-2",
+      "postId": "post-1",
+      "authorId": "user-interviewee-arjun",
+      "parentCommentId": "cmt-1",
+      "content": "Yes! We calculated 7-day retention payload sizes and discussed exponential backoff with jitter.",
+      "likes": [
+        "user-interviewer-vikram"
+      ],
+      "createdAt": "2026-12-15T12:25:02.559Z",
+      "updatedAt": "2026-12-15T12:25:02.559Z"
+    },
+    {
+      "id": "cmt-3",
+      "postId": "post-2",
+      "authorId": "user-interviewee-arjun",
+      "parentCommentId": null,
+      "content": "Focusing on optimistic UI rollback really helped me in my last panel. Thanks for sharing!",
+      "likes": [
+        "user-interviewer-sarah"
+      ],
+      "createdAt": "2026-12-15T22:25:02.559Z",
+      "updatedAt": "2026-12-15T22:25:02.559Z"
+    },
+    {
+      "postId": "post-7c49a747",
+      "authorId": "user-interviewee-arjun",
+      "parentCommentId": null,
+      "content": "Thanks for sharing this breakdown!",
+      "likes": [],
+      "id": "cmt-90f63e99",
+      "createdAt": "2026-12-17T04:25:36.671Z",
+      "updatedAt": "2026-12-17T04:25:36.671Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "userId": "user-interviewee-arjun",
+      "type": "interview_invite",
+      "title": "New Interview Invitation",
+      "message": "Vikram Rao invited you to \"Distributed Backend Systems — Invitation\" at Google.",
+      "link": "/interviews",
+      "isRead": false,
+      "createdAt": "2026-12-16T18:25:02.559Z",
+      "updatedAt": "2026-12-16T18:25:02.559Z"
+    },
+    {
+      "id": "notif-2",
+      "userId": "user-interviewer-sarah",
+      "type": "community_comment",
+      "title": "New Comment on Your Post",
+      "message": "Arjun Patel commented on \"What I Actually Look For in Senior Frontend System Design Rounds\".",
+      "link": "/community",
+      "isRead": false,
+      "createdAt": "2026-12-15T22:25:02.559Z",
+      "updatedAt": "2026-12-15T22:25:02.559Z"
+    }
+  ]
+}

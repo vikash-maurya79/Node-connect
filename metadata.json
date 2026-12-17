@@ -1,0 +1,6 @@
+{
+  "name": "Node-Connect",
+  "description": "Connecting Talent with Opportunities — real-time WebRTC video interviews, live messaging, and a technical interview community.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
